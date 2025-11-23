@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>YouTube Clone — HTML & CSS</title>
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+
+    <header class="header">
+      <div class="logo">
+        <span class="dot" aria-hidden></span>
+        <span>YouTube Clone</span>
+      </div>
+
+      <div class="search" role="search">
+        <input aria-label="Search" placeholder="Search" value="" />
+        <button>Search</button>
+      </div>
+
+      <div class="header-actions">
+        <div class="icon-btn" title="Upload">⬆️</div>
+        <div class="icon-btn" title="Notifications">🔔</div>
+        <div class="icon-btn" title="Profile">👤</div>
+      </div>
+    </header>
+
+    <aside class="sidebar">
+      <nav class="nav">
+        <a href="#">🏠 Home</a>
+        <a href="#">🔥 Trending</a>
+        <a href="#">📚 Subscriptions</a>
+        <a href="#">📺 Library</a>
+        <a href="#">⏱️ History</a>
+        <hr style="opacity:.06;margin:10px 0">
+        <a href="#">Music</a>
+        <a href="#">Sports</a>
+        <a href="#">Gaming</a>
+        <a href="#">News</a>
+      </nav>
+    </aside>
+
+    <main class="content">
+
+      <section class="hero">
+        <div class="cover" aria-hidden></div>
+        <div class="meta">
+          <h2>Featured Playlist — Chill Beats & Study Vibes</h2>
+          <p class="muted">Curated collection • 12 videos • Updated weekly</p>
+        </div>
+      </section>
+
+      <section class="grid" aria-live="polite">
+
+        <!-- Video card (copy / duplicate to add more) -->
+        <!-- Example cards below: change titles / times as needed -->
+
+        <article class="card">
+          <div class="thumb">
+            <!-- thumbnail placeholder -->
+            <picture>
+              <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='640' height='360'><rect width='100%' height='100%' fill='%23121212'/><text x='50%' y='50%' font-size='24' fill='%23bbbbbb' text-anchor='middle' dominant-baseline='middle'>Thumbnail</text></svg>" alt="thumbnail" style="width:100%;height:100%;object-fit:cover;display:block">
+            </picture>
+            <div class="duration">12:34</div>
+          </div>
+
+          <div class="row">
+            <div class="avatar" aria-hidden></div>
+            <div class="meta">
+              <p class="title">Relaxing Lo-fi Beats to Study/Work — 1 Hour</p>
+              <p class="meta2 muted">LoFi Channel • 1.2M views • 2 days ago</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><div style="width:100%;height:100%"></div><div class="duration">3:21</div></div>
+          <div class="row">
+            <div class="avatar" aria-hidden></div>
+            <div class="meta">
+              <p class="title">Quick JavaScript Tips — 10 Useful Tricks</p>
+              <p class="meta2 muted">Code Academy • 540K views • 1 week ago</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="thumb"><div style="width:100%;height:100%"></div><div class="duration">45:00</div></div>
+          <div class="row">
+            <div class="avatar" aria-hidden></div>
+            <div class="meta">
+              <p class="title">Nature Documentary: Forests of the World</p>
+              <p class="meta2 muted">Earth Films • 3.4M views • 3 months ago</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Duplicate more cards to simulate feed -->
+        <article class="card"><div class="thumb"><div style="width:100%;height:100%"></div><div class="duration">7:12</div></div><div class="row"><div class="avatar"></div><div class="meta"><p class="title">10-Minute Morning Yoga Routine</p><p class="meta2 muted">Yoga with Me • 89K views • 6 days ago</p></div></div></article>
+
+        <article class="card"><div class="thumb"><div style="width:100%;height:100%"></div><div class="duration">2:58</div></div><div class="row"><div class="avatar"></div><div class="meta"><p class="title">Top 5 Productivity Apps (2025)</p><p class="meta2 muted">Tech Reviews • 220K views • 2 weeks ago</p></div></div></article>
+
+        <article class="card"><div class="thumb"><div style="width:100%;height:100%"></div><div class="duration">15:20</div></div><div class="row"><div class="avatar"></div><div class="meta"><p class="title">Cooking: Simple 3-Ingredient Desserts</p><p class="meta2 muted">Home Chef • 410K views • 1 month ago</p></div></div></article>
+
+        <article class="card"><div class="thumb"><div style="width:100%;height:100%"></div><div class="duration">28:14</div></div><div class="row"><div class="avatar"></div><div class="meta"><p class="title">History Deep Dive: The Silk Road</p><p class="meta2 muted">History Hub • 150K views • 4 months ago</p></div></div></article>
+
+      </section>
+
+    </main>
+
+  </div>
+</body>
+</html>
